@@ -1,0 +1,12 @@
+# Konfigurasi deploy Railway untuk Laravel Portfolio
+# Docs: https://docs.railway.com/reference/config-as-code
+
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "bash scripts/railway-start.sh"
+healthcheckPath = "/up"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
